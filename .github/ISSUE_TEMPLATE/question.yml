@@ -1,0 +1,15 @@
+name: Question
+description: How do I use the plugin with SubQ or Hermes?
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Include the command or config you are using, with the model id.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        API questions about SubQ itself may be answered better by [SubQ's docs](https://docs.subq.ai).

@@ -1,0 +1,12 @@
+name: subq
+kind: model-provider
+version: "0.1.1"
+requires_hermes: ">=0.21.6"
+license: MIT
+description: >-
+  SubQ Savant (4M-token context) as a Hermes model provider. Registers one
+  provider profile and nothing else: no tools, hooks, middleware, shell commands
+  or background work.
+author: butshouldwe
+requires_env:
+  - SUBQ_API_KEY
