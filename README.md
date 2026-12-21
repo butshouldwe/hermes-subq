@@ -8,7 +8,7 @@ or a long document archive.
 ## Install
 
 ```bash
-hermes plugins install <repo-url>
+hermes plugins install https://github.com/butshouldwe/hermes-subq
 hermes auth add subq          # or set SUBQ_API_KEY
 hermes model                  # pick SubQ, then subq-savant-1.4
 ```
